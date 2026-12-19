@@ -12,7 +12,12 @@ st.set_page_config(
     page_icon="🛡️",
     layout="wide"
 )
+import sklearn
+import numpy as np
 
+st.write("Python and library versions:")
+st.write("Sklearn:", sklearn.__version__)
+st.write("NumPy:", np.__version__)
 
 # ==========================================
 # LOAD TRAINED MODELS
