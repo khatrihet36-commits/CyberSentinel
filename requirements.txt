@@ -1,6 +1,1 @@
-streamlit==1.9.0
-pandas==1.21.6
-numpy==1.11.1
-scikit-learn
-joblib==1.5.3
-plotly
+
